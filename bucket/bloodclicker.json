@@ -1,12 +1,12 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Auto-clicker for the mouse and keyboard, with a window and a command line.",
     "homepage": "https://github.com/Mouhand-Kaddo/bloodclicker",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Mouhand-Kaddo/bloodclicker/releases/download/v0.1.0/bloodclicker-0.1.0-windows-x86_64.zip",
-            "hash": "247547444012956d096fa585da59bcd4847f1d8f0d1658d49ffcf795bd3c0df4"
+            "url": "https://github.com/Mouhand-Kaddo/bloodclicker/releases/download/v0.1.1/bloodclicker-0.1.1-windows-x86_64.zip",
+            "hash": "3c2c031bf17ee9d7988b19a0debeadb8a571ca5461bb29b6f24fdb5b9281577d"
         }
     },
     "bin": "bloodclicker.com",
